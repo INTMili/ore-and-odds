@@ -35,6 +35,9 @@ h3 { font: 800 1.5rem/1.15 "Playfair Display", Georgia, serif; }
 .btn small { display: block; margin-top: 4px; font-weight: 500; font-size: 1.02rem; letter-spacing: .01em; color: #f5d9b4; }
 .btn:hover { color: #fff; filter: brightness(1.18); translate: 0 -1px; }
 .btn:active { translate: 0 1px; }
+.btn.quiet { display: inline-grid; grid-template-columns: auto auto; align-items: center; column-gap: 18px; padding-left: 24px; border-color: rgba(201, 158, 76, .6); background: rgba(8, 5, 4, .55); box-shadow: none; color: var(--cream); }
+.btn.quiet::before { content: ""; grid-row: span 2; border: solid transparent; border-width: 13px 0 13px 21px; border-left-color: var(--gold); }
+.btn.quiet small { grid-column: 2; color: var(--dim); }
 .get { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; }
 
 /* the surface */
@@ -117,7 +120,7 @@ footer { padding: 44px 0 60px; background: #0c0704; border-top: 1px solid var(--
 footer p { max-width: 82ch; }
 footer p + p { margin-top: 10px; }
 
-/* what page.js adds: the depth gauge, the pause button and the picture viewer */
+/* what page.js adds: the depth gauge, the pause button, the trailer and the picture viewer */
 .gauge { position: fixed; right: 20px; top: 50%; z-index: 5; width: 58px; height: min(56vh, 460px); translate: 0 -50%; pointer-events: none; opacity: 0; transition: opacity .3s; }
 .gauge.on { opacity: 1; }
 .gauge i { position: absolute; right: 0; width: 12px; height: 2px; background: rgba(255, 215, 130, .55); }
@@ -128,6 +131,7 @@ footer p + p { margin-top: 10px; }
 .hold:hover { border-color: var(--gold); }
 dialog { width: 100vw; height: 100vh; max-width: none; max-height: none; padding: 0; border: 0; background: rgba(4, 3, 3, .94); color: var(--cream); }
 dialog img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 56px 20px 64px; object-fit: contain; }
+dialog video { position: absolute; inset: 0; width: min(100vw - 40px, (100vh - 132px) * 16 / 9); aspect-ratio: 16 / 9; margin: auto; border-radius: 8px; background: #000; }
 dialog p { position: absolute; left: 0; right: 0; bottom: 18px; padding-inline: 20px; text-align: center; color: var(--dim); }
 dialog button { position: absolute; right: 16px; top: 12px; z-index: 1; padding: 8px 18px 7px; border: 1px solid var(--brass); border-radius: 7px; background: #170a07; color: var(--cream); font: inherit; cursor: pointer; }
 
@@ -158,6 +162,7 @@ dialog button { position: absolute; right: 16px; top: 12px; z-index: 1; padding:
   nav { justify-content: space-between; gap: 4px 14px; padding-block: 16px; }
   nav a { font-size: 1.06rem; }
   .btn { width: 100%; text-align: center; }
+  .btn.quiet { justify-content: center; text-align: left; }
   tbody th { width: 24%; }
   td, th { padding-right: 12px; }
   dl { grid-template-columns: 1fr; gap: 2px; }
