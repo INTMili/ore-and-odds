@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ore &amp; Odds: a mining and gambling game for Windows</title>
+<meta name="description" content="Dig up a fortune, then try not to lose it at blackjack. A mining and gambling game for one to four players. Free demo for Windows. No real money.">
+<meta name="theme-color" content="#070b15">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ore &amp; Odds">
+<meta property="og:description" content="Dig up a fortune, then try not to lose it at blackjack. Free demo for Windows, one to four players, no real money.">
+<meta property="og:image" content="https://intmili.github.io/ore-and-odds/img/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/playfair-display-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?d91e74ff">
+</head>
+<body>
+<a class="skip" href="#saloon">Skip to the page</a>
+
+<header class="surface" data-from="0" data-to="0">
+  <video class="loop" muted loop playsinline preload="none" poster="img/yard-1920.webp" aria-label="The mine's headframe at night, with the lights of a town behind it">
+    <source src="video/yard.webm" type="video/webm">
+    <source src="video/yard.mp4" type="video/mp4">
+  </video>
+  <nav aria-label="Page">
+    <a href="#saloon">The saloon</a>
+    <a href="#mine">The mine</a>
+    <a href="#full">Full game</a>
+    <a href="#download">Download</a>
+  </nav>
+  <div class="hero wrap">
+    <h1><img src="img/logo.webp" width="1100" height="246" alt="Ore &amp; Odds"></h1>
+    <p class="pitch">Dig up a fortune. Then try not to lose it at blackjack.</p>
+    <p class="under">A mining and gambling game for one to four players. The mine is new every time you go down, and every
+      game in the saloon shows its real odds.</p>
+    <p class="get">
+      <a class="btn" id="get-zip" href="https://github.com/INTMili/ore-and-odds/releases/download/v0.9.0/OreAndOddsDemo-0.9.0-win64.zip" download>Download the demo
+        <small>Free, for Windows. <span class="dl-size">287 MB</span> zip.</small></a>
+      <a class="more" href="#full">What the full game adds</a>
+    </p>
+  </div>
+</header>
+
+<main>
+<section class="saloon" id="saloon" data-from="0" data-to="0">
+  <div class="wrap">
+    <p class="depth">Ground level</p>
+    <h2>Your cash comes out of the rock and goes into the machines</h2>
+    <p class="lead">Seven games stand on the saloon floor. Walk up, sit down and bet what you dug. The number on each
+      card is how much of every bet that game gives back over time, so you know what you're up against.</p>
+    <figure class="wide">
+      <video class="loop" muted loop playsinline preload="none" poster="img/room-1920.webp" aria-label="Walking into the saloon: slot machines against the far wall, a bar on the left">
+        <source src="video/saloon.webm" type="video/webm">
+        <source src="video/saloon.mp4" type="video/mp4">
+      </video>
+    </figure>
+
+    <ul class="games">
+      <li class="g-motherlode">
+        <a href="img/motherlode-1920.webp"><img loading="lazy" src="img/motherlode-960.webp" srcset="img/motherlode-640.webp 640w, img/motherlode-960.webp 960w, img/motherlode-1920.webp 1920w" sizes="(min-width: 900px) 40vw, 100vw" width="1920" height="1080" alt="Three reels of picks, rocks and gems behind glass on a red Motherlode machine"></a>
+        <div><h3>Motherlode</h3><b class="back">94.4%</b></div>
+        <p>Three reels, five bets. Three gems pay 300 to 1.</p>
+        <span class="tag in">In the demo</span>
+      </li>
+      <li class="g-blackjack">
+        <a href="img/blackjack-1920.webp"><img loading="lazy" src="img/blackjack-960.webp" srcset="img/blackjack-640.webp 640w, img/blackjack-960.webp 960w, img/blackjack-1920.webp 1920w" sizes="(min-width: 900px) 60vw, 100vw" width="1920" height="1080" alt="A dealer in a green visor and red waistcoat behind the blackjack table"></a>
+        <div><h3>Blackjack</h3><b class="back">99.6%</b></div>
+        <p>Pays 3 to 2, and the dealer stands on every 17. That number is for playing by the book; the table marks the
+          book's move if you want it.</p>
+        <span class="tag in">In the demo</span>
+      </li>
+      <li class="g-horseshoe">
+        <a href="img/horseshoe-1920.webp"><img loading="lazy" src="img/horseshoe-960.webp" srcset="img/horseshoe-640.webp 640w, img/horseshoe-960.webp 960w, img/horseshoe-1920.webp 1920w" sizes="(min-width: 900px) 33vw, 100vw" width="1920" height="1080" alt="The Lucky Horseshoe slot: three reels between red curtains"></a>
+        <div><h3>Lucky Horseshoe</h3><b class="back">96.2%</b></div>
+        <p>Three reels, five lines, red curtains.</p>
+        <span class="tag in">In the demo</span>
+      </li>
+      <li class="g-roulette">
+        <a href="img/roulette-1920.webp"><img loading="lazy" src="img/roulette-960.webp" srcset="img/roulette-640.webp 640w, img/roulette-960.webp 960w, img/roulette-1920.webp 1920w" sizes="(min-width: 900px) 33vw, 100vw" width="1920" height="1080" alt="A roulette wheel and its green betting layout"></a>
+        <div><h3>Roulette</h3><b class="back">97.3%</b></div>
+        <p>One zero. A single number pays 35 to 1.</p>
+        <span class="tag">Full game</span>
+      </li>
+      <li class="g-hilo">
+        <a href="img/hilo-1920.webp"><img loading="lazy" src="img/hilo-960.webp" srcset="img/hilo-640.webp 640w, img/hilo-960.webp 960w, img/hilo-1920.webp 1920w" sizes="(min-width: 900px) 33vw, 100vw" width="1920" height="1080" alt="A blue felt table with one card face up and a deck beside it"></a>
+        <div><h3>Higher or Lower</h3><b class="back">97%</b></div>
+        <p>Call the next card. Leave with the pot whenever your nerve goes. A tie loses.</p>
+        <span class="tag">Full game</span>
+      </li>
+      <li class="g-silverspur">
+        <a href="img/silverspur-1920.webp"><img loading="lazy" src="img/silverspur-960.webp" srcset="img/silverspur-640.webp 640w, img/silverspur-960.webp 960w, img/silverspur-1920.webp 1920w" sizes="(min-width: 900px) 60vw, 100vw" width="1920" height="1080" alt="Silver Spur's bonus round: silver dollars locked in place on five reels"></a>
+        <div><h3>Silver Spur</h3><b class="back">93.9%</b></div>
+        <p>Five reels, twenty lines, free spins, four jackpots. Land six silver dollars and they lock while the rest
+          keep spinning.</p>
+        <span class="tag">Full game</span>
+      </li>
+      <li class="g-deepseam">
+        <a href="img/deepseam-1920.webp"><img loading="lazy" src="img/deepseam-960.webp" srcset="img/deepseam-640.webp 640w, img/deepseam-960.webp 960w, img/deepseam-1920.webp 1920w" sizes="(min-width: 900px) 40vw, 100vw" width="1920" height="1080" alt="Deep Seam: ore, picks and lanterns on five reels in a timbered mine"></a>
+        <div><h3>Deep Seam</h3><b class="back">93.9%</b></div>
+        <p>243 ways to win. Winners cave in, new rock drops, and the multiplier climbs to five.</p>
+        <span class="tag">Full game</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="mine" id="mine" data-from="0" data-to="25">
+  <div class="wrap">
+    <p class="depth">Going down</p>
+    <h2>A new mine every time</h2>
+    <p class="lead">This one is real: the game made it, and we cut it in half. Yours will be different, and so will the
+      one after that.</p>
+  </div>
+  <figure class="cut">
+    <div class="cut-in">
+      <img loading="lazy" src="img/mine-1600.webp" srcset="img/mine-1000.webp 1000w, img/mine-1600.webp 1600w, img/mine-3000.webp 3000w" sizes="max(100vw, 860px)" width="3000" height="1975" alt="A mine cut in half: a headframe on the surface, stairs down to a lit landing, a cavern hung with lanterns, and seams of copper, silver, gold and purple gems in the rock between them">
+      <ol class="scale" aria-hidden="true">
+        <li style="--d:0">0 m</li><li style="--d:5">5</li><li style="--d:10">10</li><li style="--d:15">15</li><li style="--d:20">20</li><li style="--d:25">25 m</li>
+      </ol>
+      <p class="stop"><span>The demo stops here, at 15 m</span></p>
+      <p class="note" style="--x:55.5; --d:-5.2"><b>The lift</b> Sell your ore and fill your lamp.</p>
+      <p class="note land" style="--x:79.2; --d:6.2"><b>The landing</b> The stairs end here. After this you dig.</p>
+      <p class="note" style="--x:20.5; --d:6.9"><b>A cavern</b> Break through and the ore is on the walls.</p>
+      <p class="note r" style="--x:63.4; --d:9.4"><b>Copper</b> 5 a piece, from 3 m</p>
+      <p class="note r" style="--x:53.5; --d:12.6"><b>Silver</b> 15 a piece, from 7 m</p>
+      <p class="note r" style="--x:72; --d:13.2"><b>Gold</b> 40 a piece, from 13 m</p>
+      <p class="note r" style="--x:48.6; --d:23.2"><b>Gems</b> 120 a piece, from 18 m</p>
+    </div>
+  </figure>
+  <div class="wrap">
+    <ul class="rules">
+      <li><b>10 min</b> on the clock. When the bell rings the lift goes up, and whatever is still in your pack is gone.</li>
+      <li><b>3 min</b> of oil in your lamp. The dark hurts, so watch the way back.</li>
+      <li><b>12 pieces</b> fill your pack, and a full pack slows you down.</li>
+      <li><b>2.5 sec</b> is how long the roof creaks before it falls. Below 12 m you get 1.8.</li>
+    </ul>
+    <div class="pair">
+      <figure>
+        <video class="loop" muted loop playsinline preload="none" poster="img/dig-960.webp" aria-label="Digging gold out of a cavern floor by lamplight">
+          <source src="video/dig.webm" type="video/webm">
+          <source src="video/dig.mp4" type="video/mp4">
+        </video>
+        <figcaption>Ore glints through the rock when your lamp is close. Dig toward it.</figcaption>
+      </figure>
+      <figure>
+        <video class="loop" muted loop playsinline preload="none" poster="img/cavein-960.webp" aria-label="Dust and rock coming down as a tunnel roof gives way">
+          <source src="video/cavein.webm" type="video/webm">
+          <source src="video/cavein.mp4" type="video/mp4">
+        </video>
+        <figcaption>The odds of a cave-in are on screen before you swing. Then it's your call.</figcaption>
+      </figure>
+    </div>
+    <div class="crew">
+      <a href="img/crew-1920.webp"><img loading="lazy" src="img/crew-960.webp" srcset="img/crew-640.webp 640w, img/crew-960.webp 960w, img/crew-1920.webp 1920w" sizes="(min-width: 900px) 55vw, 100vw" width="1920" height="1080" alt="Three miners with picks and lanterns at the foot of the stairs"></a>
+      <div>
+        <h3>Bring a crew, or go alone</h3>
+        <p>Up to four of you dig the same mine at the same time. Whatever anyone sells is split evenly, so nobody races
+          for the gold.</p>
+        <p>One player hosts and reads out the address on their screen; the others type it in. You need to be on the same
+          network, or on a free VPN such as Tailscale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="full" id="full" data-from="25" data-to="25">
+  <div class="wrap">
+    <p class="depth">25 m, bedrock</p>
+    <h2>The demo stops at 15 metres. The mine doesn't.</h2>
+    <table>
+      <caption class="hide">What the demo has, and what the full game has</caption>
+      <thead><tr><td></td><th scope="col">Demo</th><th scope="col">Full game</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">The mine</th><td>Down to 15 m</td><td>Down to 25 m</td></tr>
+        <tr><th scope="row">Ore</th><td>Copper, silver, a little gold</td><td>Four times the gold, and all the gems</td></tr>
+        <tr><th scope="row">Games</th><td>Motherlode, Lucky Horseshoe, blackjack</td><td>All seven, with eight growing jackpots</td></tr>
+        <tr><th scope="row">Gear</th><td>One upgrade for each thing you carry</td><td>Three</td></tr>
+        <tr><th scope="row">Players</th><td>1 to 4</td><td>1 to 4</td></tr>
+      </tbody>
+    </table>
+    <!-- full:soon -->
+    <p class="lead">The full game isn't out yet. It will be on this page when it is, and it starts from the cash and the
+      gear you build up in the demo.</p>
+    <!-- /full:soon -->
+  </div>
+</section>
+
+<section class="download" id="download" data-from="25" data-to="25">
+  <div class="wrap">
+    <h2>Take the demo</h2>
+    <div class="card">
+      <div>
+        <p class="get"><a class="btn" href="https://github.com/INTMili/ore-and-odds/releases/download/v0.9.0/OreAndOddsDemo-0.9.0-win64.zip" download>Download the demo
+          <small>Version <span class="ver">0.9.0</span>, <span class="dl-size">287 MB</span></small></a></p>
+        <p>Unzip it anywhere and run <b>OreAndOddsDemo.exe</b>. Rather have shortcuts and an uninstaller? Take the
+          <a id="get-setup" href="https://github.com/INTMili/ore-and-odds/releases/download/v0.9.0/OreAndOddsDemoSetup-0.9.0.exe" download>installer</a> instead. It needs no
+          admin rights.</p>
+        <p>Windows will say it doesn't recognise the app, because it isn't signed yet. Choose <b>More info</b>, then
+          <b>Run anyway</b>.</p>
+      </div>
+      <dl>
+        <dt>System</dt><dd>Windows 10 or 11, 64-bit</dd>
+        <dt>Graphics</dt><dd id="gpu">A DirectX 12 card. Tested on a GeForce RTX 3060 Ti; Settings has a Low mode for older ones.</dd>
+        <dt>Disk</dt><dd><span id="dl-unzipped">492 MB</span> once unzipped</dd>
+        <dt>Zip SHA-256</dt><dd class="sha" id="dl-sha">a5671b0456f8e9023749dccd1d6e7e3514e9dc7234aff07fe681d5a9c06fd8c6</dd>
+        <dt>Installer SHA-256</dt><dd class="sha" id="setup-sha">95fbed324700add7e1d62317f525e7be2395dbffd61e431ca8d47d0a7dc589ed</dd>
+      </dl>
+    </div>
+
+    <h2 class="q">Fair questions</h2>
+    <div class="asks">
+      <details open><summary>Is there real money in it?</summary>
+        <p>No. You earn the cash in the mine and it only exists in the game. There is nothing to buy with real money, and
+          nothing to cash out.</p></details>
+      <details><summary>Does my demo money carry over?</summary>
+        <p>Yes. The first time you start the full game on the same PC, it picks up the demo's cash and gear.</p></details>
+      <details><summary>Can I trust the odds?</summary>
+        <p>The game never bends them. What you won or lost before changes nothing about the next spin, and each game says
+          what it gives back before you sit down.</p></details>
+      <details><summary>How do I play with a friend?</summary>
+        <p>Choose Head Down the Mine, then Host a Dive, and read out the address on your screen. Your friend picks Join a
+          Friend and types it in. Windows may ask to let the game through its firewall the first time you host. Demo
+          players join demo dives, and full-game players join full ones.</p></details>
+      <details><summary>How do I remove it?</summary>
+        <p>Delete the folder, or use Settings, Apps if you took the installer. Your save stays in
+          AppData\LocalLow\AI Dev Team until you delete that too.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by the AI Dev Team, with Unity and Blender. Rock, wood and some props are scans from
+      <a href="https://polyhaven.com">Poly Haven</a> (CC0). Set in <a href="fonts/OFL-BarlowCondensed.txt">Barlow
+      Condensed</a> and <a href="fonts/OFL-PlayfairDisplay.txt">Playfair Display</a>, both under the Open Font License.</p>
+    <p>Pictures and film on this page are from the game itself. The cut-away is one of its mines, rendered from the
+      game's own models.</p>
+  </div>
+</footer>
+<script src="page.js?5d670d09" defer></script>
+</body>
+</html>
