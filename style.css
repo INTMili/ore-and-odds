@@ -57,6 +57,38 @@ nav a:hover { border-color: var(--gold); }
 .saloon { position: relative; padding: clamp(60px, 9vw, 120px) 0; background: linear-gradient(var(--room), rgba(23, 10, 7, .76) 26%, rgba(23, 10, 7, .84) 80%, var(--night)), url("img/wallpaper.webp") center top / 460px; }
 .wide { margin: clamp(34px, 4.5vw, 60px) 0; }
 .wide video { width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: 10px; }
+/* the machine that works: slot.js draws its reels and its dark lamps over the picture, which shows a little less than all of itself */
+.play { display: grid; gap: 24px clamp(24px, 4vw, 60px); margin: clamp(34px, 4.5vw, 60px) 0 clamp(46px, 6vw, 84px); }
+.play[hidden] { display: none; }
+.play h3 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.intro p { margin-top: 12px; max-width: 48ch; color: var(--dim); }
+.cab { overflow: hidden; width: 100%; max-width: 480px; margin-inline: auto; aspect-ratio: 86 / 108; border: 1px solid var(--line); border-radius: 10px; background: #1a0503; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.cab div { position: relative; width: 125.6%; margin: -5.6% 0 0 -12.8%; }
+.cab img { width: 100%; }
+.cab canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.desk { display: grid; grid-template-columns: auto 1fr; align-content: start; gap: 20px clamp(12px, 4vw, 30px); }
+.till, .bets > span { color: var(--brass); font-weight: 700; line-height: 1.4; }
+.cash { display: block; min-width: 3ch; font: 800 2.5rem/1.2 "Playfair Display", Georgia, serif; color: var(--gold); font-variant-numeric: lining-nums tabular-nums; }
+.bets { display: grid; grid-template-columns: repeat(4, minmax(36px, 68px)); gap: 3px clamp(5px, 2vw, 8px); justify-content: end; }
+.bets > span { grid-column: 1 / -1; }
+.bets label { position: relative; cursor: pointer; }
+.bets input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.bets label b { display: block; padding: 9px 0 7px; border: 1px solid var(--line); border-radius: 7px; background: rgba(8, 5, 4, .6); text-align: center; line-height: 1.2; }
+.bets input:hover + b { border-color: var(--gold); }
+.bets input:checked + b { background: linear-gradient(#ffdb8a, #d59f3f); border-color: #ffe3a3; color: #2a1604; }
+.bets input:disabled + b { opacity: .4; }
+.bets input:focus-visible + b { outline: 3px solid var(--lamp); outline-offset: 3px; }
+.spin, .said, .more-cash, .sum { grid-column: 1 / -1; }
+.spin { justify-self: stretch; font-family: inherit; cursor: pointer; }
+.spin[aria-disabled=true] { filter: saturate(.55) brightness(.72); translate: none; cursor: default; }
+.said { min-height: 1.3em; font: 800 clamp(1.45rem, 2.2vw, 1.85rem)/1.3 "Playfair Display", Georgia, serif; font-variant-numeric: lining-nums; }
+.said.won { color: var(--gold); }
+.sum { min-height: 1.5em; margin-top: -12px; color: var(--dim); }
+.more-cash { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
+.more-cash[hidden] { display: none; }
+.again { padding: 9px 20px 8px; border: 1px solid var(--brass); border-radius: 7px; background: #170a07; color: var(--cream); font: inherit; cursor: pointer; }
+.again:hover { border-color: var(--gold); color: #fff; }
+
 .games { display: grid; gap: clamp(34px, 3.6vw, 48px) var(--gap); }
 .games li { position: relative; display: flex; flex-direction: column; }
 .games a { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #000; }
@@ -135,6 +167,11 @@ dialog video { position: absolute; inset: 0; width: min(100vw - 40px, (100vh - 1
 dialog p { position: absolute; left: 0; right: 0; bottom: 18px; padding-inline: 20px; text-align: center; color: var(--dim); }
 dialog button { position: absolute; right: 16px; top: 12px; z-index: 1; padding: 8px 18px 7px; border: 1px solid var(--brass); border-radius: 7px; background: #170a07; color: var(--cream); font: inherit; cursor: pointer; }
 
+@media (min-width: 660px) {
+  .play { grid-template: auto 1fr / minmax(0, 480px) minmax(0, 520px); justify-content: center; }
+  .cab { grid-row: 1 / 3; grid-column: 1; }
+  .intro { align-self: end; padding-top: min(4vw, 56px); }
+}
 @media (min-width: 900px) {
   .games { grid-template-columns: repeat(12, 1fr); }
   .g-motherlode, .g-deepseam { grid-column: span 5; }

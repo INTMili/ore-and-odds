@@ -14,7 +14,12 @@
 <link rel="icon" href="img/icon.png">
 <link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/playfair-display-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?205bdd51">
+<link rel="stylesheet" href="style.css?fc127187">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "VideoObject", "name": "Ore & Odds trailer", "description": "Down the mine, a cave-in, then the saloon and its games.",
+  "thumbnailUrl": "https://intmili.github.io/ore-and-odds/img/social.jpg", "contentUrl": "https://intmili.github.io/ore-and-odds/video/trailer.mp4",
+  "uploadDate": "2026-12-23", "duration": "PT50S" }
+</script>
 </head>
 <body>
 <a class="skip" href="#saloon">Skip to the page</a>
@@ -38,6 +43,8 @@
     <p class="get">
       <a class="btn" id="get-zip" href="https://github.com/INTMili/ore-and-odds/releases/download/v0.9.1/OreAndOddsDemo-0.9.1-win64.zip" download>Download the demo
         <small>Free, for Windows. <span class="dl-size">286 MB</span> zip.</small></a>
+      <a class="btn quiet" id="trailer" href="video/trailer.mp4">Watch the trailer
+        <small>50 seconds. Music, no speech.</small></a>
       <a class="more" href="#full">What the full game adds</a>
     </p>
   </div>
@@ -57,11 +64,36 @@
       </video>
     </figure>
 
+    <div class="play" id="play" hidden>
+      <div class="intro">
+        <h3>This one works</h3>
+        <p>It's Motherlode, with the reels and the odds it has in the game. You start with 100, like every new miner.
+          It's play money: nothing to buy, nothing to win.</p>
+      </div>
+      <div class="cab"><div>
+        <img loading="lazy" src="img/machine-720.webp" srcset="img/machine-720.webp 720w, img/machine-1080.webp 1080w" sizes="(min-width: 1120px) 603px, (min-width: 660px) 54vw, (min-width: 540px) 603px, 112vw" width="1080" height="1350" alt="A red Motherlode machine: a sign ringed with lamps, the table of what each line pays, and three reels behind glass">
+        <canvas aria-hidden="true"></canvas>
+      </div></div>
+      <div class="desk">
+        <p class="till">Cash <b class="cash">100</b></p>
+        <div class="bets" role="radiogroup" aria-label="Bet"><span aria-hidden="true">Bet</span>
+          <label><input type="radio" name="bet" value="5" checked><b>5</b></label>
+          <label><input type="radio" name="bet" value="10"><b>10</b></label>
+          <label><input type="radio" name="bet" value="25"><b>25</b></label>
+          <label><input type="radio" name="bet" value="50"><b>50</b></label>
+        </div>
+        <button class="btn spin" type="button">Spin for 5</button>
+        <p class="said" role="status">Every stop is equally likely.</p>
+        <p class="more-cash" hidden><button class="again" type="button">Try another 100</button> <a href="#download">Go down the mine</a></p>
+        <p class="sum"></p>
+      </div>
+    </div>
+
     <ul class="games">
       <li class="g-motherlode">
         <a href="img/motherlode-1920.webp"><img loading="lazy" src="img/motherlode-960.webp" srcset="img/motherlode-640.webp 640w, img/motherlode-960.webp 960w, img/motherlode-1920.webp 1920w" sizes="(min-width: 900px) 40vw, 100vw" width="1920" height="1080" alt="Three reels of picks, rocks and gems behind glass on a red Motherlode machine"></a>
         <div><h3>Motherlode</h3><b class="back">94.4%</b></div>
-        <p>Three reels, five bets. Three gems pay 300 to 1.</p>
+        <p>Three reels, four bets. Three gems pay 300 times your bet.</p>
         <span class="tag in">In the demo</span>
       </li>
       <li class="g-blackjack">
@@ -134,7 +166,7 @@
       <li><b>10 min</b> on the clock. When the bell rings the lift goes up, and whatever is still in your pack is gone.</li>
       <li><b>3 min</b> of oil in your lamp. The dark hurts, so watch the way back.</li>
       <li><b>12 pieces</b> fill your pack, and a full pack slows you down.</li>
-      <li><b>2.5 sec</b> is how long the roof creaks before it falls. Below 12 m you get 1.8.</li>
+      <li><b>2.5 sec</b> is how long the roof creaks before it falls. From 12 m down you get 1.8.</li>
     </ul>
     <div class="pair">
       <figure>
@@ -175,7 +207,7 @@
       <tbody>
         <tr><th scope="row">The mine</th><td>Down to 15 m</td><td>Down to 25 m</td></tr>
         <tr><th scope="row">Ore</th><td>Copper, silver, a little gold</td><td>Four times the gold, and all the gems</td></tr>
-        <tr><th scope="row">Games</th><td>Motherlode, Lucky Horseshoe, blackjack</td><td>All seven, with eight growing jackpots</td></tr>
+        <tr><th scope="row">Games</th><td>Motherlode, Lucky Horseshoe, blackjack</td><td>All seven, with eight jackpots</td></tr>
         <tr><th scope="row">Gear</th><td>One upgrade for each thing you carry</td><td>Three</td></tr>
         <tr><th scope="row">Players</th><td>1 to 4</td><td>1 to 4</td></tr>
       </tbody>
@@ -243,5 +275,6 @@
   </div>
 </footer>
 <script src="page.js?57631273" defer></script>
+<script src="slot.js?1570ca85" defer></script>
 </body>
 </html>
