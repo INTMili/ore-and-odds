@@ -6,6 +6,8 @@
 <title>Ore &amp; Odds: a mining and gambling game for Windows</title>
 <meta name="description" content="Dig up a fortune, then try not to lose it at blackjack. A mining and gambling game for one to four players. Free demo for Windows. No real money.">
 <meta name="theme-color" content="#070b15">
+<link rel="canonical" href="https://intmili.github.io/ore-and-odds/">
+<meta property="og:url" content="https://intmili.github.io/ore-and-odds/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ore &amp; Odds">
 <meta property="og:description" content="Dig up a fortune, then try not to lose it at blackjack. Free demo for Windows, one to four players, no real money.">
@@ -15,6 +17,14 @@
 <link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/playfair-display-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?fc127187">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "VideoGame", "name": "Ore & Odds", "url": "https://intmili.github.io/ore-and-odds/",
+  "description": "Dig up a fortune, then try not to lose it at blackjack. A mining and gambling game with no real money in it.",
+  "image": "https://intmili.github.io/ore-and-odds/img/social.jpg", "genre": ["Mining", "Casino"], "gamePlatform": "Windows PC",
+  "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11", "playMode": ["SinglePlayer", "CoOp"],
+  "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+  "offers": { "@type": "Offer", "name": "Demo", "price": 0, "priceCurrency": "USD" } }
+</script>
 <script type="application/ld+json">
 { "@context": "https://schema.org", "@type": "VideoObject", "name": "Ore & Odds trailer", "description": "Down the mine, a cave-in, then the saloon and its games.",
   "thumbnailUrl": "https://intmili.github.io/ore-and-odds/img/social.jpg", "contentUrl": "https://intmili.github.io/ore-and-odds/video/trailer.mp4",
@@ -256,6 +266,12 @@
         <p>Choose Head Down the Mine, then Host a Dive, and read out the address on your screen. Your friend picks Join a
           Friend and types it in. Windows may ask to let the game through its firewall the first time you host. Demo
           players join demo dives, and full-game players join full ones.</p></details>
+      <details><summary>Something broke. Who do I tell?</summary>
+        <p>Us, on <a href="https://github.com/INTMili/ore-and-odds/issues/new">the game's GitHub page</a>. You need a free account
+          there, and anyone can read what you post. Say what you did and what you saw. The game's own log helps a lot: paste
+          <b>%USERPROFILE%\<wbr>AppData\<wbr>LocalLow\<wbr>AI Dev Team\<wbr>Ore _ Odds Demo</b> into File Explorer's address bar and add
+          Player.log to your report, or Player-prev.log if you've started the game again since. Read it first, because it can
+          show your Windows user name.</p></details>
       <details><summary>How do I remove it?</summary>
         <p>Delete the folder, or use Settings, Apps if you took the installer. Your save stays in
           AppData\LocalLow\AI Dev Team until you delete that too.</p></details>
